@@ -1,0 +1,25 @@
+node_modules
+dist
+build
+.env
+.env.local
+.env.*.local
+coverage
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.pytest_cache/
+*.spec
+api_url*.txt
+frontend_url*.txt
+backend_url*.txt
+ml_service.zip
+.antigravity/
+.gemini/
+.agent/
+*.log
